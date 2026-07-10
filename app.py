@@ -1,4 +1,4 @@
-from flask import Flask, request, jsonify
+from flask import Flask, request, jsonify, render_template
 import json
 import os
 from datetime import datetime
@@ -68,6 +68,12 @@ def is_valid_date(date_string):
     except ValueError:
         return False
 
+@app.route("/")
+def home():
+    """
+    Render the main dashboard.
+    """
+    return render_template("index.html")
 
 @app.route("/api/courses", methods=["POST"])
 def add_course():
