@@ -50,22 +50,34 @@ textarea {
     min-height: 100px;
 }
 
-button {
-    width: 100%;
-    padding: 12px;
-    background: #0078d4;
+.btn-primary {
+    background-color: #8B5CF6;
     color: white;
     border: none;
-    border-radius: 6px;
+    padding: 12px 24px;
+    border-radius: 8px;
     cursor: pointer;
     font-size: 16px;
-    transition: 0.3s;
+    transition: background-color 0.3s ease;
 }
 
-button:hover {
-    background: #005fa3;
+.btn-primary:hover {
+    background-color: #7C3AED;
+}
+.btn-success {
+    background-color: #F59E0B;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
 }
 
+.btn-success:hover {
+    background-color: #D97706;
+}
 .course-card {
     border: 1px solid #ddd;
     border-radius: 8px;

@@ -85,17 +85,17 @@ function displayCourses(courses){
 
             <div class="actions">
 
-                <button
+            <button
                 class="edit-btn"
                 onclick="editCourse(${course.id})">
                 Edit
-                </button>
+            </button>
 
-                <button
+            <button
                 class="delete-btn"
                 onclick="deleteCourse(${course.id})">
                 Delete
-                </button>
+            </button>
 
             </div>
 
